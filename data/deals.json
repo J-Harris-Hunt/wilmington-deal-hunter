@@ -1,5 +1,5 @@
 {
-  "last_updated": "Nov 28, 10:25 PM EST",
+  "last_updated": "Nov 29, 03:48 PM EST",
   "items": [
     {
       "id": "4ee135de2bcd8ea6",
@@ -99,6 +99,39 @@
       "condition": "Local / Used",
       "url": "https://www.craigslist.org/view/d/wilmington-black-lift-top-coffee-table/3fAVL4NRHPChz28b1o7Vu9",
       "found_at": "Nov 28, 10:25 PM EST"
+    },
+    {
+      "id": "b4c63bb62fb4a25f",
+      "source": "Craigslist (Wilmington)",
+      "title": "HP 125 USB Wired Keyboard (NIB)",
+      "price": 10.0,
+      "list_price": null,
+      "discount_pct": 0,
+      "condition": "Local / Used",
+      "url": "https://www.craigslist.org/view/d/wilmington-hp-125-usb-wired-keyboard-nib/ewFhC5wDP5JAcrSF7sRA7j",
+      "found_at": "Nov 29, 03:48 PM EST"
+    },
+    {
+      "id": "6925b3a751b67dd9",
+      "source": "Craigslist (Wilmington)",
+      "title": "Bonneville T120 \u201cTT\u201d exhaust pipe pipes",
+      "price": 325.0,
+      "list_price": null,
+      "discount_pct": 0,
+      "condition": "Local / Used",
+      "url": "https://www.craigslist.org/view/d/wilmington-bonneville-t120-tt-exhaust/73UJbWgFgdCWCnrDd3Gswk",
+      "found_at": "Nov 29, 03:48 PM EST"
+    },
+    {
+      "id": "642680396c08b670",
+      "source": "Craigslist (Wilmington)",
+      "title": "2023 Toyota Tacoma TRD Pro 4WD \u2013 Only 14,700 Miles \u2013 Excellent Conditi",
+      "price": 19400.0,
+      "list_price": null,
+      "discount_pct": 0,
+      "condition": "Local / Used",
+      "url": "https://www.craigslist.org/view/d/leland-2023-toyota-tacoma-trd-pro-4wd/iuJSgyMnYHw2BctaDvDHAC",
+      "found_at": "Nov 29, 03:48 PM EST"
     }
   ]
 }
