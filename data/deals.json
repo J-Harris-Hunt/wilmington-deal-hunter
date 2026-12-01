@@ -1,5 +1,5 @@
 {
-  "last_updated": "Nov 29, 10:52 PM EST",
+  "last_updated": "Nov 30, 09:57 PM EST",
   "items": [
     {
       "id": "4ee135de2bcd8ea6",
@@ -132,6 +132,17 @@
       "condition": "Local / Used",
       "url": "https://www.craigslist.org/view/d/leland-2023-toyota-tacoma-trd-pro-4wd/iuJSgyMnYHw2BctaDvDHAC",
       "found_at": "Nov 29, 03:48 PM EST"
+    },
+    {
+      "id": "a3606035cb8e6874",
+      "source": "Craigslist (Wilmington)",
+      "title": "Lenovo Legion 300hz 27\" Gaming Monitor - Excellent Condition",
+      "price": 120.0,
+      "list_price": null,
+      "discount_pct": 0,
+      "condition": "Local / Used",
+      "url": "https://www.craigslist.org/view/d/carolina-beach-lenovo-legion-300hz-27/epFTwH1NPpjvB7ExF8zYLL",
+      "found_at": "Nov 30, 09:57 PM EST"
     }
   ]
 }
