@@ -1,5 +1,5 @@
 {
-  "last_updated": "Dec 01, 06:24 AM EST",
+  "last_updated": "Dec 02, 06:08 AM EST",
   "items": [
     {
       "id": "4ee135de2bcd8ea6",
@@ -143,6 +143,50 @@
       "condition": "Local / Used",
       "url": "https://www.craigslist.org/view/d/carolina-beach-lenovo-legion-300hz-27/epFTwH1NPpjvB7ExF8zYLL",
       "found_at": "Nov 30, 09:57 PM EST"
+    },
+    {
+      "id": "cb4e0f90ac303918",
+      "source": "Craigslist (Wilmington)",
+      "title": "Total Technologies 15ft USB 2.0 Certified A - B Cable Black",
+      "price": 10.0,
+      "list_price": null,
+      "discount_pct": 0,
+      "condition": "Local / Used",
+      "url": "https://www.craigslist.org/view/d/wilmington-total-technologies-15ft-usb/dxeN5xehcQtnWAnk9TPxvo",
+      "found_at": "Dec 02, 06:08 AM EST"
+    },
+    {
+      "id": "1022f344fda0cb59",
+      "source": "Craigslist (Wilmington)",
+      "title": "GPUs",
+      "price": 50.0,
+      "list_price": null,
+      "discount_pct": 0,
+      "condition": "Local / Used",
+      "url": "https://www.craigslist.org/view/d/wilmington-gpus/j7FM93iHtVZxNttGNbonS6",
+      "found_at": "Dec 02, 06:08 AM EST"
+    },
+    {
+      "id": "e964abb5d5fd473c",
+      "source": "Craigslist (Wilmington)",
+      "title": "Corsair K70 Low-Profile Keyboard",
+      "price": 40.0,
+      "list_price": null,
+      "discount_pct": 0,
+      "condition": "Local / Used",
+      "url": "https://www.craigslist.org/view/d/wilmington-corsair-k70-low-profile/rz4VxBusMkFq1eh9nxmYuw",
+      "found_at": "Dec 02, 06:08 AM EST"
+    },
+    {
+      "id": "f5faa64268c3b3ea",
+      "source": "Craigslist (Wilmington)",
+      "title": "Corsair CX750F RGB Power Supply",
+      "price": 40.0,
+      "list_price": null,
+      "discount_pct": 0,
+      "condition": "Local / Used",
+      "url": "https://www.craigslist.org/view/d/wilmington-corsair-cx750f-rgb-power/s9h8GCxu4m7Qn1X8u7c8st",
+      "found_at": "Dec 02, 06:08 AM EST"
     }
   ]
 }
