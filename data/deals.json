@@ -1,5 +1,5 @@
 {
-  "last_updated": "Dec 05, 10:39 PM EST",
+  "last_updated": "Dec 06, 03:50 PM EST",
   "items": [
     {
       "id": "4ee135de2bcd8ea6",
@@ -220,6 +220,39 @@
       "condition": "Local / Used",
       "url": "https://www.craigslist.org/view/d/wilmington-sunny-health-fitness/6frDvaMbVXBqmCo9mYZeUU",
       "found_at": "Dec 05, 03:48 PM EST"
+    },
+    {
+      "id": "4bee2e1184da7bd9",
+      "source": "Craigslist (Wilmington)",
+      "title": "??? SUFFERING FROM WATER TREATMENT STICKER SHOCK ??? WE CAN HELP !!!",
+      "price": 0.0,
+      "list_price": null,
+      "discount_pct": 0,
+      "condition": "Local / Used",
+      "url": "https://www.craigslist.org/view/d/wilmington-suffering-from-water/sdPjZGC87kBLNK2T9FRF5n",
+      "found_at": "Dec 06, 03:50 PM EST"
+    },
+    {
+      "id": "695b99aa19cc00a4",
+      "source": "Craigslist (Wilmington)",
+      "title": "24\" Gaming Monitor With Box",
+      "price": 50.0,
+      "list_price": null,
+      "discount_pct": 0,
+      "condition": "Local / Used",
+      "url": "https://www.craigslist.org/view/d/wilmington-24-gaming-monitor-with-box/rdnEypv1rKRwu4zMA3BrXB",
+      "found_at": "Dec 06, 03:50 PM EST"
+    },
+    {
+      "id": "5239dc24cb70a300",
+      "source": "Craigslist (Wilmington)",
+      "title": "PS5 Slim Bundle (1TB) + 24\" Gaming Monitor",
+      "price": 780.0,
+      "list_price": null,
+      "discount_pct": 0,
+      "condition": "Local / Used",
+      "url": "https://www.craigslist.org/view/d/wilmington-ps5-slim-bundle-1tb-24/8g84V3qXymrRWx8en4Xyzr",
+      "found_at": "Dec 06, 03:50 PM EST"
     }
   ]
 }
