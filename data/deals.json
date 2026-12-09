@@ -1,5 +1,5 @@
 {
-  "last_updated": "Dec 08, 06:42 PM EST",
+  "last_updated": "Dec 09, 02:24 AM EST",
   "items": [
     {
       "id": "4ee135de2bcd8ea6",
@@ -264,6 +264,28 @@
       "condition": "Local / Used",
       "url": "https://www.craigslist.org/view/d/wilmington-black-toner-cartridge-for-hp/7Js8jkZp8RRhVzuTZ57BJR",
       "found_at": "Dec 08, 06:42 PM EST"
+    },
+    {
+      "id": "010076c28ae5c286",
+      "source": "Craigslist (Wilmington)",
+      "title": "HP 8121-0811 Cable - Phone cable (2-wire) - RJ11 (M) connectors - 10ft",
+      "price": 9.0,
+      "list_price": null,
+      "discount_pct": 0,
+      "condition": "Local / Used",
+      "url": "https://www.craigslist.org/view/d/wilmington-hp-cable-phone-cable-wire/9Ysannx1KPVvR5MBACWajk",
+      "found_at": "Dec 09, 02:24 AM EST"
+    },
+    {
+      "id": "d20e93fe859fd28c",
+      "source": "Craigslist (Wilmington)",
+      "title": "Professional Clamshell A/V ROAD CASE ONLY for 42\"+ Display Monitors",
+      "price": 225.0,
+      "list_price": null,
+      "discount_pct": 0,
+      "condition": "Local / Used",
+      "url": "https://www.craigslist.org/view/d/wilmington-professional-clamshell-v/srUVH7RMYUa8UXsfAtUKZi",
+      "found_at": "Dec 09, 02:24 AM EST"
     }
   ]
 }
