@@ -1,5 +1,5 @@
 {
-  "last_updated": "Dec 09, 02:24 AM EST",
+  "last_updated": "Dec 09, 10:30 PM EST",
   "items": [
     {
       "id": "4ee135de2bcd8ea6",
@@ -286,6 +286,17 @@
       "condition": "Local / Used",
       "url": "https://www.craigslist.org/view/d/wilmington-professional-clamshell-v/srUVH7RMYUa8UXsfAtUKZi",
       "found_at": "Dec 09, 02:24 AM EST"
+    },
+    {
+      "id": "9a296b85422d5e5d",
+      "source": "Craigslist (Wilmington)",
+      "title": "TV & Monitor Cable Bundle \u2013 DVI Cable, RG6 Coax & Splitter",
+      "price": 5.0,
+      "list_price": null,
+      "discount_pct": 0,
+      "condition": "Local / Used",
+      "url": "https://www.craigslist.org/view/d/wilmington-tv-monitor-cable-bundle-dvi/uRujZ7v8janPXSw3eYj5Bz",
+      "found_at": "Dec 09, 10:30 PM EST"
     }
   ]
 }
