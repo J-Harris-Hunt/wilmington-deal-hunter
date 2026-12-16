@@ -1,5 +1,5 @@
 {
-  "last_updated": "Dec 15, 11:21 AM EST",
+  "last_updated": "Dec 16, 01:04 AM EST",
   "items": [
     {
       "id": "4ee135de2bcd8ea6",
@@ -297,6 +297,17 @@
       "condition": "Local / Used",
       "url": "https://www.craigslist.org/view/d/wilmington-tv-monitor-cable-bundle-dvi/uRujZ7v8janPXSw3eYj5Bz",
       "found_at": "Dec 09, 10:30 PM EST"
+    },
+    {
+      "id": "eb39f835218a3b4b",
+      "source": "Craigslist (Wilmington)",
+      "title": "Belkin 16 foot USB to USB Type B Data Transfer 2.0 Printer Cable",
+      "price": 10.0,
+      "list_price": null,
+      "discount_pct": 0,
+      "condition": "Local / Used",
+      "url": "https://www.craigslist.org/view/d/wilmington-belkin-16-foot-usb-to-usb/murxJSeK6oK1mfvafpw37U",
+      "found_at": "Dec 16, 01:04 AM EST"
     }
   ]
 }
