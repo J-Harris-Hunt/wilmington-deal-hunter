@@ -1,5 +1,5 @@
 {
-  "last_updated": "Dec 16, 04:20 PM EST",
+  "last_updated": "Dec 16, 09:56 PM EST",
   "items": [
     {
       "id": "4ee135de2bcd8ea6",
@@ -308,6 +308,17 @@
       "condition": "Local / Used",
       "url": "https://www.craigslist.org/view/d/wilmington-belkin-16-foot-usb-to-usb/murxJSeK6oK1mfvafpw37U",
       "found_at": "Dec 16, 01:04 AM EST"
+    },
+    {
+      "id": "d3b42574e9f66e5b",
+      "source": "Craigslist (Wilmington)",
+      "title": "Dell 6ft USB 3.0 SuperSpeed A to USB Type B Male Black Cable 5KL2E5052",
+      "price": 10.0,
+      "list_price": null,
+      "discount_pct": 0,
+      "condition": "Local / Used",
+      "url": "https://www.craigslist.org/view/d/wilmington-dell-6ft-usb-30-superspeed/tS6fBFdMk3TwXduupoqsEZ",
+      "found_at": "Dec 16, 09:56 PM EST"
     }
   ]
 }
