@@ -1,5 +1,5 @@
 {
-  "last_updated": "Dec 17, 08:53 PM EST",
+  "last_updated": "Dec 18, 12:48 PM EST",
   "items": [
     {
       "id": "4ee135de2bcd8ea6",
@@ -319,6 +319,17 @@
       "condition": "Local / Used",
       "url": "https://www.craigslist.org/view/d/wilmington-dell-6ft-usb-30-superspeed/tS6fBFdMk3TwXduupoqsEZ",
       "found_at": "Dec 16, 09:56 PM EST"
+    },
+    {
+      "id": "6179154761effbb9",
+      "source": "Craigslist (Wilmington)",
+      "title": "Lot of Desktop Computers",
+      "price": 75.0,
+      "list_price": null,
+      "discount_pct": 0,
+      "condition": "Local / Used",
+      "url": "https://www.craigslist.org/view/d/wilmington-lot-of-desktop-computers/gEWceV3HCLB3pCDrdvD5HS",
+      "found_at": "Dec 18, 12:48 PM EST"
     }
   ]
 }
