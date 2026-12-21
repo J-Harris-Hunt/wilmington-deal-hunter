@@ -1,5 +1,5 @@
 {
-  "last_updated": "Dec 20, 12:27 PM EST",
+  "last_updated": "Dec 20, 08:45 PM EST",
   "items": [
     {
       "id": "4ee135de2bcd8ea6",
@@ -330,6 +330,28 @@
       "condition": "Local / Used",
       "url": "https://www.craigslist.org/view/d/wilmington-lot-of-desktop-computers/gEWceV3HCLB3pCDrdvD5HS",
       "found_at": "Dec 18, 12:48 PM EST"
+    },
+    {
+      "id": "39672b0d95e334fe",
+      "source": "Craigslist (Wilmington)",
+      "title": "Wanted old Motorcycles \ud83c\udfcd\ufe0f (800)220-9683 www.wantedoldmotorcycles.com",
+      "price": null,
+      "list_price": null,
+      "discount_pct": 0,
+      "condition": "Local / Used",
+      "url": "https://www.craigslist.org/view/d/wilmington-wanted-old-motorcycles/3wP4PubVqoCj2gtkK9MpF5",
+      "found_at": "Dec 20, 08:45 PM EST"
+    },
+    {
+      "id": "8fcd868d415ab914",
+      "source": "Craigslist (Wilmington)",
+      "title": "Incline Trainer Treadmill by True Fitness",
+      "price": 2400.0,
+      "list_price": null,
+      "discount_pct": 0,
+      "condition": "Local / Used",
+      "url": "https://www.craigslist.org/view/d/wilmington-incline-trainer-treadmill-by/2KNKXZMxRT795KXr1VUnXq",
+      "found_at": "Dec 20, 08:45 PM EST"
     }
   ]
 }
