@@ -1,5 +1,5 @@
 {
-  "last_updated": "Dec 21, 10:38 PM EST",
+  "last_updated": "Dec 22, 02:34 PM EST",
   "items": [
     {
       "id": "4ee135de2bcd8ea6",
@@ -374,6 +374,17 @@
       "condition": "Local / Used",
       "url": "https://www.craigslist.org/view/d/wilmington-acer-swift-14-rtx-4060-core/bTyf7b8AR1tkrxdMNkCefn",
       "found_at": "Dec 21, 10:38 PM EST"
+    },
+    {
+      "id": "5b375e22af432acc",
+      "source": "Craigslist (Wilmington)",
+      "title": "2014 Honda Odyssey LX 4dr Mini Van",
+      "price": 7900.0,
+      "list_price": null,
+      "discount_pct": 0,
+      "condition": "Local / Used",
+      "url": "https://www.craigslist.org/view/d/wilmington-2014-honda-odyssey-lx-4dr/kjMdsEQNdFrpXSpu3NkMHQ",
+      "found_at": "Dec 22, 02:34 PM EST"
     }
   ]
 }
