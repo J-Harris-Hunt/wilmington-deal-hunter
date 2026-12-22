@@ -1,5 +1,5 @@
 {
-  "last_updated": "Dec 21, 04:15 PM EST",
+  "last_updated": "Dec 21, 10:38 PM EST",
   "items": [
     {
       "id": "4ee135de2bcd8ea6",
@@ -352,6 +352,28 @@
       "condition": "Local / Used",
       "url": "https://www.craigslist.org/view/d/wilmington-incline-trainer-treadmill-by/2KNKXZMxRT795KXr1VUnXq",
       "found_at": "Dec 20, 08:45 PM EST"
+    },
+    {
+      "id": "b2078f39781b22b6",
+      "source": "Craigslist (Wilmington)",
+      "title": "TP-Link 2000Mbps Powerline Adaptor",
+      "price": 30.0,
+      "list_price": null,
+      "discount_pct": 0,
+      "condition": "Local / Used",
+      "url": "https://www.craigslist.org/view/d/winnabow-tp-link-2000mbps-powerline/2HzqBhk9VyuEi96syTUyFu",
+      "found_at": "Dec 21, 10:38 PM EST"
+    },
+    {
+      "id": "efdbd505e19fce83",
+      "source": "Craigslist (Wilmington)",
+      "title": "Acer Swift X 14 - RTX 4060, Core Ultra 7, 2.8K 120Hz, 1TB - w/ box",
+      "price": 825.0,
+      "list_price": null,
+      "discount_pct": 0,
+      "condition": "Local / Used",
+      "url": "https://www.craigslist.org/view/d/wilmington-acer-swift-14-rtx-4060-core/bTyf7b8AR1tkrxdMNkCefn",
+      "found_at": "Dec 21, 10:38 PM EST"
     }
   ]
 }
