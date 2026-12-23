@@ -1,5 +1,5 @@
 {
-  "last_updated": "Dec 22, 10:01 PM EST",
+  "last_updated": "Dec 23, 02:14 PM EST",
   "items": [
     {
       "id": "4ee135de2bcd8ea6",
@@ -396,6 +396,28 @@
       "condition": "Local / Used",
       "url": "https://www.craigslist.org/view/d/wilmington-2025-ford-350-super-duty-xl/if9ujDU15J1gok2X7tXtj9",
       "found_at": "Dec 22, 10:01 PM EST"
+    },
+    {
+      "id": "d97c68d4ac07e1d7",
+      "source": "Craigslist (Wilmington)",
+      "title": "2019 *Ford* *F-350 *F350SD 4WD Supercab Utility Compressor",
+      "price": 17380.0,
+      "list_price": null,
+      "discount_pct": 0,
+      "condition": "Local / Used",
+      "url": "https://www.craigslist.org/view/d/wilmington-2019-ford-350-f350sd-4wd/4uWNaLMzHxHJf8M96W2vqk",
+      "found_at": "Dec 23, 02:14 PM EST"
+    },
+    {
+      "id": "0e17aaa61140f3dd",
+      "source": "Craigslist (Wilmington)",
+      "title": "2020 *Ford* *F-550 *F550SD 4WD Supercab Cab Chassis* Wh",
+      "price": 23440.0,
+      "list_price": null,
+      "discount_pct": 0,
+      "condition": "Local / Used",
+      "url": "https://www.craigslist.org/view/d/wilmington-2020-ford-550-f550sd-4wd/sCZfKTcSMiKnvbwV3Z8CV8",
+      "found_at": "Dec 23, 02:14 PM EST"
     }
   ]
 }
