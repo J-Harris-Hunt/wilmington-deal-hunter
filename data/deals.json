@@ -1,5 +1,5 @@
 {
-  "last_updated": "Dec 22, 02:34 PM EST",
+  "last_updated": "Dec 22, 10:01 PM EST",
   "items": [
     {
       "id": "4ee135de2bcd8ea6",
@@ -385,6 +385,17 @@
       "condition": "Local / Used",
       "url": "https://www.craigslist.org/view/d/wilmington-2014-honda-odyssey-lx-4dr/kjMdsEQNdFrpXSpu3NkMHQ",
       "found_at": "Dec 22, 02:34 PM EST"
+    },
+    {
+      "id": "fb63ca75ba847f2d",
+      "source": "Craigslist (Wilmington)",
+      "title": "2025 Ford F-350 Super Duty XL 4x4 4dr Crew Cab 8 ft. LB SRW Pickup",
+      "price": 38700.0,
+      "list_price": null,
+      "discount_pct": 0,
+      "condition": "Local / Used",
+      "url": "https://www.craigslist.org/view/d/wilmington-2025-ford-350-super-duty-xl/if9ujDU15J1gok2X7tXtj9",
+      "found_at": "Dec 22, 10:01 PM EST"
     }
   ]
 }
