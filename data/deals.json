@@ -1,5 +1,5 @@
 {
-  "last_updated": "Dec 23, 09:58 PM EST",
+  "last_updated": "Dec 24, 02:07 PM EST",
   "items": [
     {
       "id": "4ee135de2bcd8ea6",
@@ -418,6 +418,17 @@
       "condition": "Local / Used",
       "url": "https://www.craigslist.org/view/d/wilmington-2020-ford-550-f550sd-4wd/sCZfKTcSMiKnvbwV3Z8CV8",
       "found_at": "Dec 23, 02:14 PM EST"
+    },
+    {
+      "id": "8b5f56ff9bca61f8",
+      "source": "Craigslist (Wilmington)",
+      "title": "Total Technologies 15ft USB 2.0 Certified A - B Cable Black",
+      "price": 10.0,
+      "list_price": null,
+      "discount_pct": 0,
+      "condition": "Local / Used",
+      "url": "https://www.craigslist.org/view/d/wilmington-total-technologies-15ft-usb/18qR6RXPCFvmUVtw95Apkx",
+      "found_at": "Dec 24, 02:07 PM EST"
     }
   ]
 }
