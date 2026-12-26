@@ -1,5 +1,5 @@
 {
-  "last_updated": "Dec 25, 09:43 PM EST",
+  "last_updated": "Dec 26, 12:48 PM EST",
   "items": [
     {
       "id": "4ee135de2bcd8ea6",
@@ -429,6 +429,17 @@
       "condition": "Local / Used",
       "url": "https://www.craigslist.org/view/d/wilmington-total-technologies-15ft-usb/18qR6RXPCFvmUVtw95Apkx",
       "found_at": "Dec 24, 02:07 PM EST"
+    },
+    {
+      "id": "966b93250fc8984a",
+      "source": "Craigslist (Wilmington)",
+      "title": "2022 RAM ProMaster City Wagon",
+      "price": 7999.0,
+      "list_price": null,
+      "discount_pct": 0,
+      "condition": "Local / Used",
+      "url": "https://www.craigslist.org/view/d/wilmington-2022-ram-promaster-city-wagon/f4mfw9ehV7ePuy4iVmg8Xa",
+      "found_at": "Dec 26, 12:48 PM EST"
     }
   ]
 }
