@@ -1,5 +1,5 @@
 {
-  "last_updated": "Dec 26, 09:09 PM EST",
+  "last_updated": "Dec 27, 01:11 PM EST",
   "items": [
     {
       "id": "4ee135de2bcd8ea6",
@@ -440,6 +440,17 @@
       "condition": "Local / Used",
       "url": "https://www.craigslist.org/view/d/wilmington-2022-ram-promaster-city-wagon/f4mfw9ehV7ePuy4iVmg8Xa",
       "found_at": "Dec 26, 12:48 PM EST"
+    },
+    {
+      "id": "bf8f080bc30a12f2",
+      "source": "Craigslist (Wilmington)",
+      "title": "Luggage-Computer Bags-Attache Briefcase Ten Dollars Each",
+      "price": 10.0,
+      "list_price": null,
+      "discount_pct": 0,
+      "condition": "Local / Used",
+      "url": "https://www.craigslist.org/view/d/wilmington-luggage-computer-bags/99j86MNxyvCZjtfBR8fvN2",
+      "found_at": "Dec 27, 01:11 PM EST"
     }
   ]
 }
