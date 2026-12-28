@@ -1,5 +1,5 @@
 {
-  "last_updated": "Dec 27, 09:34 PM EST",
+  "last_updated": "Dec 28, 05:52 PM EST",
   "items": [
     {
       "id": "4ee135de2bcd8ea6",
@@ -473,6 +473,50 @@
       "condition": "Local / Used",
       "url": "https://www.craigslist.org/view/d/wilmington-2016-gmc-canyon-sle-crew-cab/5MuqGwFvuNJAovRVgdn3Ja",
       "found_at": "Dec 27, 09:34 PM EST"
+    },
+    {
+      "id": "71de6216357ba2a0",
+      "source": "Craigslist (Wilmington)",
+      "title": "Apple iPad - 9th Generation - Wi-Fi - 64 GB - Model A2602",
+      "price": 200.0,
+      "list_price": null,
+      "discount_pct": 0,
+      "condition": "Local / Used",
+      "url": "https://www.craigslist.org/view/d/carolina-beach-apple-ipad-9th/2CMbWs3beAN2WHvGnvKc1a",
+      "found_at": "Dec 28, 05:52 PM EST"
+    },
+    {
+      "id": "4fff119239113cfb",
+      "source": "Craigslist (Wilmington)",
+      "title": "Brother TD4420DN Shipping Label Printer with Postage Scale",
+      "price": 175.0,
+      "list_price": null,
+      "discount_pct": 0,
+      "condition": "Local / Used",
+      "url": "https://www.craigslist.org/view/d/carolina-beach-brother-td4420dn/uXrtrGckUzh3nDzHuU1AVC",
+      "found_at": "Dec 28, 05:52 PM EST"
+    },
+    {
+      "id": "c707c6a9c3dc8cd7",
+      "source": "Craigslist (Wilmington)",
+      "title": "Acer Swift X 14 - RTX 4060, Core Ultra 7, 2.8K 120Hz, 1TB - w/ box",
+      "price": 585.0,
+      "list_price": null,
+      "discount_pct": 0,
+      "condition": "Local / Used",
+      "url": "https://www.craigslist.org/view/d/carolina-beach-acer-swift-14-rtx-4060/p6uMPuXdnjnt7Rs1yyVFoV",
+      "found_at": "Dec 28, 05:52 PM EST"
+    },
+    {
+      "id": "23f3cb2a22547774",
+      "source": "Craigslist (Wilmington)",
+      "title": "Acer Swift X 14 - RTX 4060, Core Ultra 7, 2.8K 120Hz, 1TB - w/ box",
+      "price": 525.0,
+      "list_price": null,
+      "discount_pct": 0,
+      "condition": "Local / Used",
+      "url": "https://www.craigslist.org/view/d/carolina-beach-acer-swift-14-rtx-4060/1fHjKdWZ93yEoX4YbRdkba",
+      "found_at": "Dec 28, 05:52 PM EST"
     }
   ]
 }
