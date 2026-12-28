@@ -1,5 +1,5 @@
 {
-  "last_updated": "Dec 27, 01:11 PM EST",
+  "last_updated": "Dec 27, 09:34 PM EST",
   "items": [
     {
       "id": "4ee135de2bcd8ea6",
@@ -451,6 +451,28 @@
       "condition": "Local / Used",
       "url": "https://www.craigslist.org/view/d/wilmington-luggage-computer-bags/99j86MNxyvCZjtfBR8fvN2",
       "found_at": "Dec 27, 01:11 PM EST"
+    },
+    {
+      "id": "463197c910510e24",
+      "source": "Craigslist (Wilmington)",
+      "title": "2017 Ford Transit 250 Van Low Roof 60/40 Pass.130-in. WB",
+      "price": 9980.0,
+      "list_price": null,
+      "discount_pct": 0,
+      "condition": "Local / Used",
+      "url": "https://www.craigslist.org/view/d/wilmington-2017-ford-transit-250-van/5ZBEVU7o4VovvZKeqmrTJj",
+      "found_at": "Dec 27, 09:34 PM EST"
+    },
+    {
+      "id": "34e4823c6731b864",
+      "source": "Craigslist (Wilmington)",
+      "title": "2016 GMC Canyon SLE Crew Cab 2WD Long Box",
+      "price": 8950.0,
+      "list_price": null,
+      "discount_pct": 0,
+      "condition": "Local / Used",
+      "url": "https://www.craigslist.org/view/d/wilmington-2016-gmc-canyon-sle-crew-cab/5MuqGwFvuNJAovRVgdn3Ja",
+      "found_at": "Dec 27, 09:34 PM EST"
     }
   ]
 }
