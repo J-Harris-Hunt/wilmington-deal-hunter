@@ -1,5 +1,5 @@
 {
-  "last_updated": "Dec 28, 05:52 PM EST",
+  "last_updated": "Dec 28, 11:31 PM EST",
   "items": [
     {
       "id": "4ee135de2bcd8ea6",
@@ -517,6 +517,17 @@
       "condition": "Local / Used",
       "url": "https://www.craigslist.org/view/d/carolina-beach-acer-swift-14-rtx-4060/1fHjKdWZ93yEoX4YbRdkba",
       "found_at": "Dec 28, 05:52 PM EST"
+    },
+    {
+      "id": "9dcd2e060d02ad04",
+      "source": "Craigslist (Wilmington)",
+      "title": "Cisco 700-08209-01 Catalyst Rack Mount Hardware Kit",
+      "price": 10.0,
+      "list_price": null,
+      "discount_pct": 0,
+      "condition": "Local / Used",
+      "url": "https://www.craigslist.org/view/d/wilmington-cisco-catalyst-rack-mount/dSkjDKcGkJzU5P65T2Bf5L",
+      "found_at": "Dec 28, 11:31 PM EST"
     }
   ]
 }
