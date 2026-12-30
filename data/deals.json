@@ -1,5 +1,5 @@
 {
-  "last_updated": "Dec 29, 03:18 PM EST",
+  "last_updated": "Dec 29, 10:11 PM EST",
   "items": [
     {
       "id": "4ee135de2bcd8ea6",
@@ -528,6 +528,17 @@
       "condition": "Local / Used",
       "url": "https://www.craigslist.org/view/d/wilmington-cisco-catalyst-rack-mount/dSkjDKcGkJzU5P65T2Bf5L",
       "found_at": "Dec 28, 11:31 PM EST"
+    },
+    {
+      "id": "34fbaa4d9abe51d5",
+      "source": "Craigslist (Wilmington)",
+      "title": "2017 Chevrolet City Express LS",
+      "price": 4999.0,
+      "list_price": null,
+      "discount_pct": 0,
+      "condition": "Local / Used",
+      "url": "https://www.craigslist.org/view/d/wilmington-2017-chevrolet-city-express/qfTyG2qoMe6MGWMz7xsTkQ",
+      "found_at": "Dec 29, 10:11 PM EST"
     }
   ]
 }
