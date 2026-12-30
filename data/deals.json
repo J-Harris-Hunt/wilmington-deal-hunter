@@ -1,5 +1,5 @@
 {
-  "last_updated": "Dec 29, 10:11 PM EST",
+  "last_updated": "Dec 30, 05:10 PM EST",
   "items": [
     {
       "id": "4ee135de2bcd8ea6",
@@ -539,6 +539,28 @@
       "condition": "Local / Used",
       "url": "https://www.craigslist.org/view/d/wilmington-2017-chevrolet-city-express/qfTyG2qoMe6MGWMz7xsTkQ",
       "found_at": "Dec 29, 10:11 PM EST"
+    },
+    {
+      "id": "76264316137118aa",
+      "source": "Craigslist (Wilmington)",
+      "title": "LG HDMI 2.0 Monitor Cable part # EAD65185201",
+      "price": 12.0,
+      "list_price": null,
+      "discount_pct": 0,
+      "condition": "Local / Used",
+      "url": "https://www.craigslist.org/view/d/wilmington-lg-hdmi-20-monitor-cable/qDJRY7KfuzAzucMETqGHwR",
+      "found_at": "Dec 30, 05:10 PM EST"
+    },
+    {
+      "id": "b86e2c14b00a1238",
+      "source": "Craigslist (Wilmington)",
+      "title": "Trade xbox one s for gameing laptop",
+      "price": null,
+      "list_price": null,
+      "discount_pct": 0,
+      "condition": "Local / Used",
+      "url": "https://www.craigslist.org/view/d/leland-trade-xbox-one-for-gameing-laptop/svVLyDMbtyYRKjdjqkEyf2",
+      "found_at": "Dec 30, 05:10 PM EST"
     }
   ]
 }
