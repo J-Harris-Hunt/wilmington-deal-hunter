@@ -1,5 +1,5 @@
 {
-  "last_updated": "Dec 31, 10:27 PM EST",
+  "last_updated": "Jan 01, 03:18 PM EST",
   "items": [
     {
       "id": "4ee135de2bcd8ea6",
@@ -561,6 +561,28 @@
       "condition": "Local / Used",
       "url": "https://www.craigslist.org/view/d/leland-trade-xbox-one-for-gameing-laptop/svVLyDMbtyYRKjdjqkEyf2",
       "found_at": "Dec 30, 05:10 PM EST"
+    },
+    {
+      "id": "b0cd68ef8c936c3f",
+      "source": "Craigslist (Wilmington)",
+      "title": "Orbi 770 Mesh Wifi 7 system with 2 Satellites",
+      "price": 280.0,
+      "list_price": null,
+      "discount_pct": 0,
+      "condition": "Local / Used",
+      "url": "https://www.craigslist.org/view/d/wilmington-orbi-770-mesh-wifi-system/x9Z9GusrNArztkLrAPA8nD",
+      "found_at": "Jan 01, 03:18 PM EST"
+    },
+    {
+      "id": "3816c18874d40496",
+      "source": "Craigslist (Wilmington)",
+      "title": "HARTMANN TAN TWEED AND LEATHER CARRY ON BAG TOTE",
+      "price": 75.0,
+      "list_price": null,
+      "discount_pct": 0,
+      "condition": "Local / Used",
+      "url": "https://www.craigslist.org/view/d/bolivia-hartmann-tan-tweed-and-leather/b8q2a2e2uagcpPiFXhpuaC",
+      "found_at": "Jan 01, 03:18 PM EST"
     }
   ]
 }
