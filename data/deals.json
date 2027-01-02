@@ -1,5 +1,5 @@
 {
-  "last_updated": "Jan 01, 10:01 PM EST",
+  "last_updated": "Jan 02, 01:39 PM EST",
   "items": [
     {
       "id": "4ee135de2bcd8ea6",
@@ -583,6 +583,17 @@
       "condition": "Local / Used",
       "url": "https://www.craigslist.org/view/d/bolivia-hartmann-tan-tweed-and-leather/b8q2a2e2uagcpPiFXhpuaC",
       "found_at": "Jan 01, 03:18 PM EST"
+    },
+    {
+      "id": "e4e87ba559b023c8",
+      "source": "Craigslist (Wilmington)",
+      "title": "Acer 34\"Ultra Wide Curved Gaming Monitor Nitro XZ2 400 nits 3440x1440",
+      "price": 205.0,
+      "list_price": null,
+      "discount_pct": 0,
+      "condition": "Local / Used",
+      "url": "https://www.craigslist.org/view/d/carolina-beach-acer-34ultra-wide-curved/c2bKizkzXtrGBTftwDvErb",
+      "found_at": "Jan 02, 01:39 PM EST"
     }
   ]
 }
